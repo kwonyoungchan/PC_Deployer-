@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|c:\\users\\yckwon\\documents\\github\\pc_deployer-\\pc_deployer\\pc_deployer\\services\\batchgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|solutionrelative:pc_deployer\\services\\batchgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|c:\\users\\yckwon\\documents\\github\\pc_deployer-\\pc_deployer\\pc_deployer\\forms\\formxmlselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|solutionrelative:pc_deployer\\forms\\formxmlselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|c:\\users\\yckwon\\documents\\github\\pc_deployer-\\pc_deployer\\pc_deployer\\services\\deploymentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|solutionrelative:pc_deployer\\services\\deploymentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|c:\\users\\yckwon\\documents\\github\\pc_deployer-\\pc_deployer\\pc_deployer\\services\\configgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|solutionrelative:pc_deployer\\services\\configgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|c:\\users\\yckwon\\documents\\github\\pc_deployer-\\pc_deployer\\pc_deployer\\forms\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|solutionrelative:pc_deployer\\forms\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|c:\\users\\yckwon\\documents\\github\\pc_deployer-\\pc_deployer\\pc_deployer\\forms\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|solutionrelative:pc_deployer\\forms\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|c:\\users\\yckwon\\documents\\github\\pc_deployer-\\pc_deployer\\pc_deployer\\models\\projectconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|solutionrelative:pc_deployer\\models\\projectconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|c:\\users\\yckwon\\documents\\github\\pc_deployer-\\pc_deployer\\pc_deployer\\forms\\formmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|solutionrelative:pc_deployer\\forms\\formmain.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|c:\\users\\yckwon\\documents\\github\\pc_deployer-\\pc_deployer\\pc_deployer\\forms\\formxmlselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|solutionrelative:pc_deployer\\forms\\formxmlselect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|c:\\users\\yckwon\\documents\\github\\pc_deployer-\\pc_deployer\\pc_deployer\\forms\\formxmlselect.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|solutionrelative:pc_deployer\\forms\\formxmlselect.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|c:\\users\\yckwon\\documents\\github\\pc_deployer-\\pc_deployer\\pc_deployer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A8AE214-1E80-4B51-B3D8-729AC72BBBBD}|PC_Deployer\\PC_Deployer.csproj|solutionrelative:pc_deployer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormMain.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Forms\\FormMain.Designer.cs",
+              "RelativeDocumentMoniker": "PC_Deployer\\Forms\\FormMain.Designer.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Forms\\FormMain.Designer.cs",
+              "RelativeToolTip": "PC_Deployer\\Forms\\FormMain.Designer.cs",
+              "ViewState": "AgIAALsAAAAAAAAAAAAcwNcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:59:45.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormMain.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Forms\\FormMain.cs",
+              "RelativeDocumentMoniker": "PC_Deployer\\Forms\\FormMain.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Forms\\FormMain.cs",
+              "RelativeToolTip": "PC_Deployer\\Forms\\FormMain.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAkwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:59:23.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormXmlSelect.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Forms\\FormXmlSelect.Designer.cs",
+              "RelativeDocumentMoniker": "PC_Deployer\\Forms\\FormXmlSelect.Designer.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Forms\\FormXmlSelect.Designer.cs",
+              "RelativeToolTip": "PC_Deployer\\Forms\\FormXmlSelect.Designer.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAcwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:56:17.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormXmlSelect.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Forms\\FormXmlSelect.cs",
+              "RelativeDocumentMoniker": "PC_Deployer\\Forms\\FormXmlSelect.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Forms\\FormXmlSelect.cs",
+              "RelativeToolTip": "PC_Deployer\\Forms\\FormXmlSelect.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:56:10.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Program.cs",
+              "RelativeDocumentMoniker": "PC_Deployer\\Program.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Program.cs",
+              "RelativeToolTip": "PC_Deployer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:55:44.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormMain.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Forms\\FormMain.cs",
+              "RelativeDocumentMoniker": "PC_Deployer\\Forms\\FormMain.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Forms\\FormMain.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "PC_Deployer\\Forms\\FormMain.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:55:35.891Z",
+              "EditorCaption": " [\uB514\uC790\uC778]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormXmlSelect.cs [\uB514\uC790\uC778]",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Forms\\FormXmlSelect.cs",
+              "RelativeDocumentMoniker": "PC_Deployer\\Forms\\FormXmlSelect.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Forms\\FormXmlSelect.cs [\uB514\uC790\uC778]",
+              "RelativeToolTip": "PC_Deployer\\Forms\\FormXmlSelect.cs [\uB514\uC790\uC778]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:55:19.481Z",
+              "EditorCaption": " [\uB514\uC790\uC778]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConfigGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Services\\ConfigGenerator.cs",
+              "RelativeDocumentMoniker": "PC_Deployer\\Services\\ConfigGenerator.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Services\\ConfigGenerator.cs",
+              "RelativeToolTip": "PC_Deployer\\Services\\ConfigGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:54:50.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeploymentManager.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Services\\DeploymentManager.cs",
+              "RelativeDocumentMoniker": "PC_Deployer\\Services\\DeploymentManager.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Services\\DeploymentManager.cs",
+              "RelativeToolTip": "PC_Deployer\\Services\\DeploymentManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:54:40.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BatchGenerator.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Services\\BatchGenerator.cs",
+              "RelativeDocumentMoniker": "PC_Deployer\\Services\\BatchGenerator.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Services\\BatchGenerator.cs",
+              "RelativeToolTip": "PC_Deployer\\Services\\BatchGenerator.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAABYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:54:32.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProjectConfig.cs",
+              "DocumentMoniker": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Models\\ProjectConfig.cs",
+              "RelativeDocumentMoniker": "PC_Deployer\\Models\\ProjectConfig.cs",
+              "ToolTip": "C:\\Users\\ycKwon\\Documents\\GitHub\\PC_Deployer-\\PC_Deployer\\PC_Deployer\\Models\\ProjectConfig.cs",
+              "RelativeToolTip": "PC_Deployer\\Models\\ProjectConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:54:15.979Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

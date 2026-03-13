@@ -1,0 +1,10 @@
+C:\Users\ycKwon\Documents\GitHub\PC_Deployer-\PC_Deployer\PC_Deployer\obj\x64\Debug\PC_Deployer.csproj.AssemblyReference.cache
+C:\Users\ycKwon\Documents\GitHub\PC_Deployer-\PC_Deployer\PC_Deployer\obj\x64\Debug\PC_Deployer.Properties.Resources.resources
+C:\Users\ycKwon\Documents\GitHub\PC_Deployer-\PC_Deployer\PC_Deployer\obj\x64\Debug\PC_Deployer.csproj.GenerateResource.cache
+C:\Users\ycKwon\Documents\GitHub\PC_Deployer-\PC_Deployer\PC_Deployer\obj\x64\Debug\PC_Deployer.csproj.CoreCompileInputs.cache
+C:\Users\ycKwon\Documents\GitHub\PC_Deployer-\PC_Deployer\PC_Deployer\bin\x64\Debug\PC_Deployer.exe.config
+C:\Users\ycKwon\Documents\GitHub\PC_Deployer-\PC_Deployer\PC_Deployer\bin\x64\Debug\PC_Deployer.exe
+C:\Users\ycKwon\Documents\GitHub\PC_Deployer-\PC_Deployer\PC_Deployer\bin\x64\Debug\PC_Deployer.pdb
+C:\Users\ycKwon\Documents\GitHub\PC_Deployer-\PC_Deployer\PC_Deployer\obj\x64\Debug\PC_Deployer.exe
+C:\Users\ycKwon\Documents\GitHub\PC_Deployer-\PC_Deployer\PC_Deployer\obj\x64\Debug\PC_Deployer.pdb
+C:\Users\ycKwon\Documents\GitHub\PC_Deployer-\PC_Deployer\PC_Deployer\obj\x64\Debug\PC_Deployer.exe.config
